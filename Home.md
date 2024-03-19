@@ -2,6 +2,8 @@
 ### Features:
 AES Encryption In An Easy To Use Terminal Application. Encrypt Any ```Plain Text``` Files With Any Password.
 
+---
+
 ### How To Use
 #### Encrypting
 1. Place Your Files Into The Same Directory As ```file-encryptor.exe```
